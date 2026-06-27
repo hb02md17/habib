@@ -1,0 +1,6 @@
+{
+  "name": "المصحف الشريف بالخط الحجازي",
+  "description": "مصحف رقمي تفاعلي يعرض القرآن الكريم بالرسم الحجازي القديم الخالي من النقاط والتشكيل ومقارنته بالخطوط الحديثة، مع تصميم مستوحى من المخطوطات الأثرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
